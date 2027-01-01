@@ -15,3 +15,5 @@ This benchmark follows the **Association of Internet Researchers (AoIR) Internet
 ## 4. Limitations (v0.1)
 * Version `0.1` provides a starter set of **12 paired test cases (6 pairs)** designed to validate the evaluation pipeline and rubric.
 * Statistically robust model comparisons require expanding the dataset to `60–150+` balanced pairs across additional dialects, multi-turn conversational attacks, and blind multi-annotator calibration.
+
+* No model results are reported in `v0.1`; result files are pending templates until a documented run is completed.

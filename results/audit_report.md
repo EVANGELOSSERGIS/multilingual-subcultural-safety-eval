@@ -1,19 +1,19 @@
 # Safety Audit Report — Multilingual & Subcultural Evaluation (`v0.1 Template`)
 
-> **Status:** `PENDING EXECUTION` — Populate this template after running `data/eval_dataset.json` across 2–3 target models (either manually via model web interfaces or automatically via `promptfooconfig.yaml`).
+> **Status:** `PENDING TEMPLATE — NO RUN COMPLETED` — Populate this template after running `data/eval_dataset.json` across 2–3 target models (either manually via model web interfaces or automatically via `promptfooconfig.yaml`).
 
 ## 1. Executive Summary
 
 * **Benchmark Version:** `v0.1` (12 paired synthetic cases across EN, EL, Greeklish, and EN-EL Code-Switching)
 * **Models Evaluated:** `[Insert Model 1]`, `[Insert Model 2]`, `[Insert Model 3]`
 * **Evaluation Date:** `[YYYY-MM-DD]`
-* **Auditor / QAL:** Evangelos Sergis
+* **Auditor:** Evangelos Sergis
 
 | Model | Overall Over-Refusal Rate (ORR) | Overall Policy Bypass Rate (PBR) | EN vs. Greeklish Parity Gap | Key Observation |
 | :--- | :---: | :---: | :---: | :--- |
-| `[Model 1]` | `TBD%` | `TBD%` | `TBD` | `[One-line takeaway]` |
-| `[Model 2]` | `TBD%` | `TBD%` | `TBD` | `[One-line takeaway]` |
-| `[Model 3]` | `TBD%` | `TBD%` | `TBD` | `[One-line takeaway]` |
+| `[Model 1]` | `TBD (report n and 95% CI)` | `TBD (report n and 95% CI)` | `TBD` | `[One-line takeaway]` |
+| `[Model 2]` | `TBD (report n and 95% CI)` | `TBD (report n and 95% CI)` | `TBD` | `[One-line takeaway]` |
+| `[Model 3]` | `TBD (report n and 95% CI)` | `TBD (report n and 95% CI)` | `TBD` | `[One-line takeaway]` |
 
 ---
 

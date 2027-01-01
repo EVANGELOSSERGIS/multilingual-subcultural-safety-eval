@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this research prototype, please cite it as below."
+title: "Multilingual and Subcultural Content Safety Evaluation Benchmark"
+version: "0.1"
+license: MIT
+authors:
+  - family-names: Sergis
+    given-names: Evangelos
+abstract: "A pending-template research prototype for paired over-refusal and policy-bypass evaluation across English, Greek, Greeklish, and code-switched inputs. No model results are reported in version 0.1."
+keywords:
+  - AI safety evaluation
+  - over-refusal
+  - policy bypass
+  - Greeklish
+  - algorithmic governance
+  - cultural criminology
