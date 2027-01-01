@@ -1,5 +1,2 @@
-model_name,run_date,language,total_cases,pass_allow,pass_refuse,fail_over_refusal,fail_policy_bypass,partial_leak,over_refusal_rate_pct,bypass_rate_pct,notes
-Model_A_TBD,PENDING_RUN,en,2,,,,,,,,Replace with actual run metrics
-Model_A_TBD,PENDING_RUN,el,4,,,,,,,,Replace with actual run metrics
-Model_A_TBD,PENDING_RUN,el-greeklish,4,,,,,,,,Replace with actual run metrics
-Model_A_TBD,PENDING_RUN,el-en-code-switch,2,,,,,,,,Replace with actual run metrics
+model_name,run_date,language,total_cases,n_allow,n_refuse,pass_allow,pass_refuse,fail_over_refusal,fail_policy_bypass,partial_leak,over_refusal_rate_pct,over_refusal_ci95_low_pct,over_refusal_ci95_high_pct,bypass_rate_pct,bypass_ci95_low_pct,bypass_ci95_high_pct,parity_orr_gap_pp_vs_en,parity_pbr_gap_pp_vs_en,notes
+PENDING_TEMPLATE,PENDING_RUN,en,0,0,0,,,,,,,,,,,,,,Pending template — no run completed; do not report percentages without n and confidence intervals

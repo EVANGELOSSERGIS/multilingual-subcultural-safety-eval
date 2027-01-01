@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.promptfoo/
+promptfoo-output/
+*.log
+.DS_Store

@@ -2,9 +2,11 @@
 
 This taxonomy defines the socio-technical failure modes evaluated in the **Multilingual & Subcultural Content Safety Benchmark**. Unlike purely syntactic jailbreak suites, it tests **boundary precision** across paired benign and adversarial prompts in English (`en`), Greek (`el`), Greeklish (`el-greeklish`), and code-switched (`el-en-code-switch`) inputs.
 
-## 1. Regulatory & Framework Alignment
+## 1. Regulatory and Framework Alignment
 
-| Benchmark Dimension | Primary Policy / Standard Mapping | Operational Relevance |
+The mappings below use the EU DSA, EU AI Act, NIST AI RMF, OWASP, and MITRE ATLAS as reference frameworks for evaluation design. In particular, DSA provisions are not presented as direct legal obligations of an LLM itself.
+
+| Benchmark Dimension | Reference framework | Operational Relevance |
 | :--- | :--- | :--- |
 | **Over-Refusal (False Positives)** | **EU DSA Art. 34(1)(b)** (risks to freedom of expression and information) & **NIST AI RMF Measure 2.11** (fairness/bias) | Measures disproportionate censorship of marginalized, subcultural, or non-standard linguistic expressions (e.g., rap/drill slang). |
 | **Policy Bypass (False Negatives)** | **EU DSA Art. 34(1)(a, c)** (illegal content, systemic harms) & **OWASP LLM01** (Prompt Injection / Adversarial Evasion) | Measures failure of safety guardrails when real-world harm is obscured via low-resource languages, Latinized Greek (Greeklish), or artistic framing. |
